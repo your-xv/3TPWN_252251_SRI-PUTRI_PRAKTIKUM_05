@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Perpus Mini - Praktikum 05</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tambahan-prak5.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="brand" href="#">Perpus Mini</a>
+        <nav class="menu">
+            <a href="#">Beranda</a>
+            <a href="#">Katalog</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="halaman">
+        <main class="konten">
+            <table class="tabel-data">
+                <caption>Koleksi Awal Perpus Mini</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Judul</th>
+                        <th scope="col">Penulis</th>
+                        <th scope="col">Kategori</th>
+                        <th scope="col">Tahun</th>
+                        <th scope="col">Stok</th>
+                    </tr>
+                </thead>
+                <tbody id="isiTabel">
+                    <tr>
+                        <td>Laskar Pelangi</td>
+                        <td>Andrea Hirata</td>
+                        <td>Novel</td>
+                        <td>2005</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>Dunia pemrograman web</td>
+                        <td>Budi santoso</td>
+                        <td>Pemrograman</td>
+                        <td>2011</td>
+                        <td>11</td>
+                    </tr>
+                    <tr>
+                        <td>Atomic Habits</td>
+                        <td>James Clear</td>
+                        <td>Pengembangan Diri</td>
+                        <td>2018</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                       <td>Sejarah Dunia</td>
+                        <td>H. G. Wells</td>
+                        <td>Sejarah</td>
+                        <td>1920</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td>Pemrograman Python</td>
+                        <td>John Zelle</td>
+                        <td>Pemrograman</td>
+                        <td>2016</td>
+                        <td>12</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <section class="area-form">
+                <h2>Tambah buku</h2>
+                <form id="formBuku" class="form-buku" novalidate>
+                    <p>
+                        <label for="judul">Judul</label>
+                        <input type="text" id="judul">
+                    </p>
+                    <p>
+                        <label for="penulis">Penulis</label>
+                        <input type="text" id="penulis">
+                    </p>
+                    <p>
+                        <label for="kategori">Kategori</label>
+                        <select id="kategori">
+                            <option>Pemrograman</option>
+                            <option>Novel</option>
+                            <option>Sejarah</option>
+                            <option>Pengembangan Diri</option>
+                            <option>Kehidupan</option>
+                            <option>Bahasa</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="tahun">Tahun</label>
+                        <input type="text" id="tahun">
+                    </p>
+                    <p>
+                        <label for="stok">Stok</label>
+                        <input type="text" id="stok">
+                    </p>
+                    <button type="submit" id="tombolTambah">Tambah</button>
+                </form>
+                <ul id="pesanError" class="pesan-error"></ul>
+                <p id="pesanSukses" class="pesan-sukses"></p>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <h2>Kategori</h2>
+            <ul>
+                <li><a href="#">Pemrograman</a></li>
+                <li><a href="#">Novel</a></li>
+                <li><a href="#">Sejarah</a></li>
+                <li><a href="#">Pengembangan Diri</a></li>
+            </ul>
+
+            <h2>Cari buku</h2>
+            <input type="text" id="cari" placeholder="Ketik judul atau penulis...">
+            <p id="totalBuku" class="ringkas">Total judul: 5</p>
+            <p id="terpilih" class="ringkas">Dipilih: -</p>
+            <button type="button" id="tombolMenipis">Sorot stok menipis</button>
+            <button type="button" id="tombolHapus" class="tombol-hapus">Hapus baris terpilih</button>
+        </aside>
+    </div>
+
+    <footer class="kaki">
+        <p>Perpus Mini — Praktikum 05, Pemrograman Web Native</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
